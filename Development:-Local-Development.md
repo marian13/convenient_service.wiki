@@ -29,4 +29,4 @@
 
 # Docker
 
-Check [Docker-Development](https://github.com/marian13/convenient_service/wiki/Development:-Docker-Development).
+Check [Docker Development](https://github.com/marian13/convenient_service/wiki/Development:-Docker-Development) wiki.
