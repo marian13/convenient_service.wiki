@@ -76,3 +76,7 @@
   ```bash
   bundle exec rake docker:ruby_3.1:bash
   ```
+
+# Linters, tests, coverage, etc
+
+Open interactive bash and use the same commands as in the [Local Development](https://github.com/marian13/convenient_service/wiki/Development:-Local-Development) wiki.
