@@ -23,7 +23,7 @@
 
 # Setup
 
-- Clone the repo.
+- Clone the [repo](https://github.com/marian13/convenient_service).
 
   ```bash
   git clone git@github.com:marian13/convenient_service.git
@@ -43,7 +43,7 @@
 
 # Linters
 
-- Rubocop
+- [Rubocop](https://github.com/rubocop/rubocop)
 
   ```bash
   bundle exec rake rubocop
@@ -51,7 +51,7 @@
 
 # Tests
 
-- RSpec
+- [RSpec](https://rspec.info/)
 
   ```bash
   bundle exec rake rspec
@@ -59,10 +59,22 @@
 
 # Coverage
 
-- SimpleCov
+- [SimpleCov](https://github.com/simplecov-ruby/simplecov)
 
   ```bash
   bundle exec rake coverage:open
+  ```
+
+# Docs
+
+- Generate docs with [SDoc](https://github.com/zzak/sdoc).
+  ```bash
+  bundle exec rake docs:generate
+  ```
+
+- Open docs.
+  ```bash
+  bundle exec rake docs:open
   ```
 
 # Docker
