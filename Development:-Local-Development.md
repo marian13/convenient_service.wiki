@@ -12,3 +12,17 @@
   ```bash
   alias rk='bundle exec rake'
   ```
+
+# Linters
+
+- Rubocop
+  ```bash
+  bundle exec rake rubocop
+  ```
+
+# Tests
+
+- RSpec
+  ```bash
+  bundle exec rake rspec
+  ```
