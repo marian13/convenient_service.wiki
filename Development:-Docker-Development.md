@@ -79,4 +79,4 @@
 
 # Linters, tests, coverage, etc
 
-Open interactive bash and use the same commands as in the [Local Development](https://github.com/marian13/convenient_service/wiki/Development:-Local-Development) wiki.
+Open an interactive bash and use the same commands as in the [Local Development](https://github.com/marian13/convenient_service/wiki/Development:-Local-Development) wiki.
