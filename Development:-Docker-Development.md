@@ -77,7 +77,7 @@
   bundle exec rake docker:ruby_3.1:bash
   ```
 
-**NOTE:** All bash commands listed above create a volume under the hood. As a result, any changes in the source files from the host are automatically visible in the containers and vice versa. 
+**NOTE:** All bash commands listed above automatically create [volumes](https://docs.docker.com/storage/volumes/) under the hood. As a result, any changes in the source files from the host are immediately visible in the containers and vice versa. 
 
 # Linters, tests, coverage, etc
 
