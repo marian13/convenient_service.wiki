@@ -4,6 +4,8 @@
 
 - [Ruby 2.7, 3.0, 3.1](https://www.ruby-lang.org/en/).
 
+- [bundler](https://bundler.io/).
+
 - [rake](https://github.com/ruby/rake).
 
 - rake alias (optional).
