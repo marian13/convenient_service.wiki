@@ -45,7 +45,20 @@
 
 # Build containers
 
-- 
+- Ruby 2.7
+  ```bash
+  bundle exec rake docker:ruby_2.7:build
+  ```
+
+- Ruby 3.0
+  ```bash
+  bundle exec rake docker:ruby_3.0:build
+  ```
+
+- Ruby 3.1
+  ```bash
+  bundle exec rake docker:ruby_3.1:build
+  ```
 
 # Interactive bash in containers
 
