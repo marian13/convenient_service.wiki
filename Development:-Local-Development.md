@@ -1,6 +1,6 @@
 # Prerequisites
 
-- Ruby version manager ([asdf](https://asdf-vm.com/) with [Ruby plugin](https://github.com/asdf-vm/asdf-ruby) is preferred, but not required)
+- Ruby version manager ([asdf](https://asdf-vm.com/) with [Ruby plugin](https://github.com/asdf-vm/asdf-ruby) is preferred, but not required).
 
 - [Ruby 2.7, 3.0, 3.1](https://www.ruby-lang.org/en/).
 
