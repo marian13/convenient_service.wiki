@@ -1,6 +1,6 @@
 # Prerequisites
 
-- [Docker](https://www.docker.com/).
+- [Docker](https://www.docker.com/)
 
 - Ruby version manager ([asdf](https://asdf-vm.com/) with [Ruby plugin](https://github.com/asdf-vm/asdf-ruby) is preferred, but not required)
 
