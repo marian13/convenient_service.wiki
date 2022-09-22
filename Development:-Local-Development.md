@@ -21,7 +21,7 @@
   alias rk='bundle exec rake'
   ```
 
-# Initial setup
+# Setup
 
 - Clone the repo.
 
