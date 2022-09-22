@@ -6,11 +6,39 @@
 
 - [bundler](https://bundler.io/)
 
+  ```bash
+  gem install bundler
+  ```
+
 - [rake](https://github.com/ruby/rake)
 
-- rake alias (optional)
+  ```bash
+  gem install rake
+  ```
+
+- `bundle exec rake` alias (optional)
   ```bash
   alias rk='bundle exec rake'
+  ```
+
+# Initial setup
+
+- Clone the repo.
+
+  ```bash
+  git clone git@github.com:marian13/convenient_service.git
+  ```
+
+- Navigate to it.
+  
+  ```bash
+  cd convenient_service
+  ```
+
+- Install dependencies.
+
+  ```bash
+  bundle exec rake deps:install
   ```
 
 # Linters
