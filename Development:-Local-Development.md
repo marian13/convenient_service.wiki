@@ -29,6 +29,14 @@
   bundle exec rake rspec
   ```
 
+# Coverage
+
+- SimpleCov
+
+  ```bash
+  bundle exec rake coverage:open
+  ```
+
 # Docker
 
 Check [Docker Development](https://github.com/marian13/convenient_service/wiki/Development:-Docker-Development) wiki.
