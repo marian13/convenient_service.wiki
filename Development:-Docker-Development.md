@@ -77,6 +77,8 @@
   bundle exec rake docker:ruby_3.1:bash
   ```
 
+**NOTE:** All bash commands listed above create a volume under the hood. As a result, any changes in the source files from the host are automatically visible in the containers and vice versa. 
+
 # Linters, tests, coverage, etc
 
 Open an interactive bash and use the same commands as in the [Local Development](https://github.com/marian13/convenient_service/wiki/Development:-Local-Development) wiki.
