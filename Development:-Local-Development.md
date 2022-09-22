@@ -23,7 +23,7 @@
 
 # Setup
 
-- Clone the [repo](https://github.com/marian13/convenient_service).
+- Clone [the repo](https://github.com/marian13/convenient_service).
 
   ```bash
   git clone git@github.com:marian13/convenient_service.git
