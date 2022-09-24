@@ -106,7 +106,7 @@
 
 # Release
 
-- Bump new version, create git tag and push to rubygems (using [gem-release](https://github.com/svenfuchs/gem-release))
+- Bump a new gem version, create a corresponding git tag and push it to the rubygems (using [gem-release](https://github.com/svenfuchs/gem-release))
   ```bash
   # TODO
   ```
