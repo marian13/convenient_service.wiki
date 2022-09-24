@@ -51,7 +51,7 @@
 - Run Standard specs.
 
   ```bash
-  task rspec:rails_5.2
+  task rspec:standard
   ```
 
 - Run Rails 5.2 specs.
