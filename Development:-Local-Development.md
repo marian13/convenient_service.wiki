@@ -104,6 +104,13 @@
   task docs:open
   ```
 
+# Release
+
+- Bump new version, create git tag and push to rubygems (using [gem-release](https://github.com/svenfuchs/gem-release))
+  ```bash
+  # TODO
+  ```
+
 # Docker
 
 Check [Docker Development](https://github.com/marian13/convenient_service/wiki/Development:-Docker-Development) wiki.
