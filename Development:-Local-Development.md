@@ -10,16 +10,7 @@
   gem install bundler
   ```
 
-- [rake](https://github.com/ruby/rake)
-
-  ```bash
-  gem install rake
-  ```
-
-- `bundle exec rake` alias (optional)
-  ```bash
-  alias rk='bundle exec rake'
-  ```
+- [Task](https://taskfile.dev/installation/)
 
 # Setup
 
