@@ -33,7 +33,7 @@
 
 - Ruby 3.0
   ```bash
-  task docker:buildruby_3.0
+  task docker:build:ruby_3.0
   ```
 
 - Ruby 3.1
