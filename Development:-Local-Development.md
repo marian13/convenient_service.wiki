@@ -42,10 +42,46 @@
 
 # Tests
 
-- [RSpec](https://rspec.info/)
+- Run all specs ([RSpec](https://rspec.info/).
 
   ```bash
   task rspec
+  ```
+
+- Run Standard specs.
+
+  ```bash
+  task rspec:rails_5.2
+  ```
+
+- Run Rails 5.2 specs.
+
+  ```bash
+  task rspec:rails_5.2
+  ```
+
+- Run Rails 6.0 specs.
+
+  ```bash
+  task rspec:rails_6.0
+  ```
+
+- Run Rails 6.1 specs.
+
+  ```bash
+  task rspec:rails_6.1
+  ```
+
+- Run Rails 7.0 specs.
+
+  ```bash
+  task rspec:rails_7.0
+  ```
+
+- Run Dry specs.
+
+  ```bash
+  task rspec:dry
   ```
 
 # Coverage
