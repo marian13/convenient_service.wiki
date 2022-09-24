@@ -2,26 +2,7 @@
 
 - [Docker](https://www.docker.com/)
 
-- Ruby version manager ([asdf](https://asdf-vm.com/) with [Ruby plugin](https://github.com/asdf-vm/asdf-ruby) is preferred, but not required)
-
-- Latest [Ruby](https://www.ruby-lang.org/en/)
-
-- [bundler](https://bundler.io/)
-
-  ```bash
-  gem install bundler
-  ```
-
-- [rake](https://github.com/ruby/rake)
-
-  ```bash
-  gem install rake
-  ```
-
-- `bundle exec rake` alias (optional)
-  ```bash
-  alias rk='bundle exec rake'
-  ```
+- [Task](https://taskfile.dev/installation/)
 
 # Setup
 
@@ -40,41 +21,41 @@
 - Build Docker images.
 
   ```bash
-  bundle exec rake docker:build
+  task docker:build
   ```
 
 # Build containers
 
 - Ruby 2.7
   ```bash
-  bundle exec rake docker:ruby_2.7:build
+  task docker:build:ruby_2.7
   ```
 
 - Ruby 3.0
   ```bash
-  bundle exec rake docker:ruby_3.0:build
+  task docker:buildruby_3.0
   ```
 
 - Ruby 3.1
   ```bash
-  bundle exec rake docker:ruby_3.1:build
+  task docker:build:ruby_3.1
   ```
 
 # Interactive bash in containers
 
 - Ruby 2.7
   ```bash
-  bundle exec rake docker:ruby_2.7:bash
+  task docker:bash:ruby_2.7
   ```
 
 - Ruby 3.0
   ```bash
-  bundle exec rake docker:ruby_3.0:bash
+  task docker:bash:ruby_3.0
   ```
 
 - Ruby 3.1
   ```bash
-  bundle exec rake docker:ruby_3.1:bash
+  task docker:bash:ruby_3.1
   ```
 
 **NOTE:** All bash commands listed above automatically create [volumes](https://docs.docker.com/storage/volumes/) under the hood. As a result, any changes in the source files from the host are immediately visible in the containers and vice versa. 
