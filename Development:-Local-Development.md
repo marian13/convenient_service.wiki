@@ -42,7 +42,7 @@
 
 # Tests
 
-- Run all specs ([RSpec](https://rspec.info/).
+- Run all specs ([RSpec](https://rspec.info/)).
 
   ```bash
   task rspec
