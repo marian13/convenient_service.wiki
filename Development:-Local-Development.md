@@ -1,8 +1,8 @@
 # Prerequisites
 
-- Ruby version manager ([asdf](https://asdf-vm.com/) with [Ruby plugin](https://github.com/asdf-vm/asdf-ruby) is preferred, but not required)
+- Ruby version manager ([asdf](https://asdf-vm.com/guide/getting-started.html#_1-install-dependencies) with [Ruby plugin](https://github.com/asdf-vm/asdf-ruby) is preferred, but not required)
 
-- [Ruby 2.7, 3.0, 3.1](https://www.ruby-lang.org/en/)
+- [Ruby 2.7, 3.0, 3.1](https://asdf-vm.com/guide/getting-started.html#_5-install-a-version)
 
 - [bundler](https://bundler.io/)
 
@@ -29,7 +29,7 @@
 - Install dependencies.
 
   ```bash
-  bundle exec rake deps:install
+  task deps:install
   ```
 
 # Linters
@@ -37,7 +37,7 @@
 - [Rubocop](https://github.com/rubocop/rubocop)
 
   ```bash
-  bundle exec rake rubocop
+  task rubocop
   ```
 
 # Tests
@@ -45,7 +45,7 @@
 - [RSpec](https://rspec.info/)
 
   ```bash
-  bundle exec rake rspec
+  task rspec
   ```
 
 # Coverage
@@ -53,19 +53,19 @@
 - [SimpleCov](https://github.com/simplecov-ruby/simplecov)
 
   ```bash
-  bundle exec rake coverage:open
+  task coverage:open
   ```
 
 # Docs
 
 - Generate docs with [SDoc](https://github.com/zzak/sdoc).
   ```bash
-  bundle exec rake docs:generate
+  task docs:generate
   ```
 
 - Open docs.
   ```bash
-  bundle exec rake docs:open
+  task docs:open
   ```
 
 # Docker
