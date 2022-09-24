@@ -2,7 +2,7 @@
 
 - Ruby version manager ([asdf](https://asdf-vm.com/guide/getting-started.html#_1-install-dependencies) with [Ruby plugin](https://github.com/asdf-vm/asdf-ruby) is preferred, but not required)
 
-- [Ruby 2.7, 3.0, 3.1](https://asdf-vm.com/guide/getting-started.html#_5-install-a-version)
+- [Ruby 2.7, 3.0, 3.1](https://www.ruby-lang.org/en/)
 
 - [bundler](https://bundler.io/)
 
