@@ -10,11 +10,11 @@
 
 **When (does it happen)?**
 
-When executing `bin/confirm` for the first time.
+When executing any new file from `bin` folder for the first time.
  
 **How (to resolve it)?**
 
-Run the following command:
+Run a command like the following:
 ```bash
 chmod +x bin/confirm
 ```
