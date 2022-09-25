@@ -32,6 +32,50 @@
   task deps:install
   ```
 
+# Playground
+
+- irb with without any external dependencies.
+
+  ```bash
+  task playground
+  ```
+
+- irb with with all external dependencies.
+
+  ```bash
+  task playground:all
+  ```
+
+- irb with Rails 5.2.
+
+  ```bash
+  task playground:rails_5.2
+  ```
+
+- irb with Rails 6.0.
+
+  ```bash
+  task playground:rails_6.0
+  ```
+
+- irb with Rails 6.1.
+
+  ```bash
+  task playground:rails_6.1
+  ```
+
+- irb with Rails 7.0.
+
+  ```bash
+  task playground:rails_7.0
+  ```
+
+- irb with Rails 6.1.
+
+  ```bash
+  task playground:dry
+  ```
+
 # Linters
 
 - [Rubocop](https://github.com/rubocop/rubocop)
