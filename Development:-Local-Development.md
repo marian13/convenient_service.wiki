@@ -76,7 +76,7 @@
   task playground:rails_7.0
   ```
 
-- irb with Rails 6.1.
+- irb with Dry.
 
   ```bash
   task playground:dry
