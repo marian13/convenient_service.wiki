@@ -84,7 +84,7 @@
 
 **NOTE:** Do not use Cmd + C (Ctrl + C) to exit from irb.
 
-<img width="720" alt="Screenshot 2022-09-25 at 10 26 44" src="https://user-images.githubusercontent.com/22632866/192133217-101fd3de-bfbc-43d2-82a2-044e013adf46.png">
+<img width="960" alt="Screenshot 2022-09-25 at 10 26 44" src="https://user-images.githubusercontent.com/22632866/192133217-101fd3de-bfbc-43d2-82a2-044e013adf46.png">
 
 # Linters
 
