@@ -1,5 +1,3 @@
----
-
 ### ID (of the issue): CS-1
 
 **What (is the issue)?**
