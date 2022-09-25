@@ -88,10 +88,15 @@
 
 # Linters
 
-- [Rubocop](https://github.com/rubocop/rubocop)
+- Lint all files by [Rubocop](https://github.com/rubocop/rubocop).
 
   ```bash
   task rubocop
+  ```
+
+- Lint a single file by [Rubocop](https://github.com/rubocop/rubocop).
+  ```bash
+  task rubocop -- task rubocop -- lib/convenient_service/configs/standard.rb
   ```
 
 # Tests
@@ -136,6 +141,15 @@
 
   ```bash
   task rspec:dry
+  ```
+
+- Run a single file.
+  ```bash
+  task rspec -- task rspec -- spec/lib/convenient_service/configs/standard_spec.rb                                                                
+  ```
+ 
+  ```bash
+  task rspec:rails_5.2 -- task rspec -- spec/lib/convenient_service/configs/standard_spec.rb                                                                
   ```
 
 # Coverage
