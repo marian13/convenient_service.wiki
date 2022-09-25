@@ -2,11 +2,11 @@
 
 **What (is the issue)?**
 
-```
--bash: bin/confirm: Permission denied
-```
+  ```
+  -bash: bin/confirm: Permission denied
+  ```
 
-<img width="960" alt="Screenshot 2022-09-25 at 14 53 54" src="https://user-images.githubusercontent.com/22632866/192142100-cc55a4d2-3390-4605-95a2-f609f20a978c.png">
+  <img width="960" alt="Screenshot 2022-09-25 at 14 53 54" src="https://user-images.githubusercontent.com/22632866/192142100-cc55a4d2-3390-4605-95a2-f609f20a978c.png">
 
 **When (does it happen)?**
 
