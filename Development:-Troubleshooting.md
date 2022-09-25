@@ -25,5 +25,3 @@ chmod +x bin/confirm
 
 - [chmod at linux.die.net](https://linux.die.net/man/1/chmod)
 - [chmod at SS64](https://ss64.com/osx/chmod.html) 
-
----
