@@ -1,4 +1,4 @@
-### ID (of the issue): CS-1 (bash: Permission denied)
+## ID (of the issue): CS-1 (bash: Permission denied)
 
 **What (is the issue)?**
 
