@@ -60,6 +60,6 @@
 
 **NOTE:** All bash commands listed above automatically create [volumes](https://docs.docker.com/storage/volumes/) under the hood. As a result, any changes in the source files from the host are immediately visible in the containers and vice versa. 
 
-# Linters, tests, coverage, docs, etc
+# Playground, linters, tests, coverage, docs, etc
 
 Open an interactive bash and use the same commands as in the [Local Development](https://github.com/marian13/convenient_service/wiki/Development:-Local-Development) wiki.
