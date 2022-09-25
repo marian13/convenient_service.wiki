@@ -82,7 +82,7 @@
   task playground:dry
   ```
 
-**NOTE:** Do not use `cmd + c` (`ctrl + c`) to exit from irb. Prefer `exit`, `quit` or `cmd + d` (`ctrl + d). Check the following picture:
+**NOTE:** Do not use `cmd + c` (`ctrl + c`) to exit from irb. Prefer `exit`, `quit` or `cmd + d` (`ctrl + d`). Check the following picture:
 
 <img width="960" alt="Screenshot 2022-09-25 at 10 26 44" src="https://user-images.githubusercontent.com/22632866/192133217-101fd3de-bfbc-43d2-82a2-044e013adf46.png">
 
@@ -160,7 +160,7 @@
 
 # Release
 
-- Bump a new gem version, create a corresponding git tag and push it to the rubygems (using [gem-release](https://github.com/svenfuchs/gem-release))
+- Bump a new gem version, create a corresponding [git tag](https://git-scm.com/book/en/v2/Git-Basics-Tagging), push to GitHub and deploy to the [RubyGems](https://rubygems.org/) (using [gem-release](https://github.com/svenfuchs/gem-release))
   ```bash
   # TODO
   ```
