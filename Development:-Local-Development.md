@@ -145,11 +145,11 @@
 
 - Run a single file.
   ```bash
-  task rspec -- task rspec -- spec/lib/convenient_service/configs/standard_spec.rb                                                                
+  task rspec -- spec/lib/convenient_service/configs/standard_spec.rb                                                                
   ```
  
   ```bash
-  task rspec:rails_5.2 -- task rspec -- spec/lib/convenient_service/configs/standard_spec.rb                                                                
+  task rspec:rails_5.2 -- spec/lib/convenient_service/configs/standard_spec.rb                                                                
   ```
 
 # Coverage
