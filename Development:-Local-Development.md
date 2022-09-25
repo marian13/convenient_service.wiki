@@ -40,7 +40,13 @@
   task playground
   ```
 
-- irb with with all external dependencies.
+  or 
+
+  ```bash
+  task playground:standard
+  ```
+
+- irb with all external dependencies.
 
   ```bash
   task playground:all
