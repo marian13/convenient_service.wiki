@@ -34,7 +34,7 @@
 
 # Playground
 
-- irb with without any external dependencies.
+- [irb](https://github.com/ruby/irb) with without any external dependencies.
 
   ```bash
   task playground
