@@ -182,3 +182,7 @@
 # Docker
 
 Check [Docker Development](https://github.com/marian13/convenient_service/wiki/Development:-Docker-Development) wiki.
+
+# More tasks
+
+Check [Taskfile.yml](https://github.com/marian13/convenient_service/blob/main/Taskfile.yml) for the full list of possible tasks.
