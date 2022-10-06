@@ -7,23 +7,17 @@ This glossary makes sense only in the context of this library. Do not use it as 
 Own method or const means a method or const that is defined directly in the caller class. For example
 
 ```ruby
-module Test
-end
+module A
+  FOO = :foo
 
-Test.const_get(:File)
-# => File, from Ruby Core.
-
-ConvenientService::Utils::Module::GetOwnConst.call(Test, :File)
-# => nil, not File from Ruby Core.
-
-module Test
-  class File
+  module B
+    BAR = :bar
   end
 end
 
-Test.const_get(:File)
-# => Test::File
+ConvenientService::Utils::Module::GetOwnConst.call(B, :FOO)
+# nil, since FOO is defined in A, not in B
 
-ConvenientService::Utils::Module::GetOwnConst.call(Test, :File)
-# => Test::File
+ConvenientService::Utils::Module::GetOwnConst.call(B, :BAR)
+# A::B::BAR, since BAR is defined directly in B
 ```
