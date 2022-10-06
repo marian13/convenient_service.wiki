@@ -1,5 +1,3 @@
-# Glossary
-
 ❗❗❗**DISCLAMER**❗❗❗
 
 This glossary makes sense only in the context of this library. Do not use it as an authoritative source for term definitions outside of [convenient_service](https://github.com/marian13/convenient_service). Thanks.
