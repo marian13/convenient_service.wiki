@@ -7,6 +7,8 @@ This glossary makes sense only in the context of this library. Do not use it as 
 Own method or const means a method or const that is defined directly in the caller class. For example
 
 ```ruby
+# task playground
+
 module A
   FOO = :foo
 
