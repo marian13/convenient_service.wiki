@@ -17,9 +17,9 @@ module A
   end
 end
 
-ConvenientService::Utils::Module::GetOwnConst.call(B, :FOO)
+ConvenientService::Utils::Module::GetOwnConst.call(A::B, :FOO)
 # nil, since FOO is defined in A, not in B
 
-ConvenientService::Utils::Module::GetOwnConst.call(B, :BAR)
-# A::B::BAR, since BAR is defined directly in B
+ConvenientService::Utils::Module::GetOwnConst.call(A::B, :BAR)
+# :bar (value of A::B::BAR), since BAR is defined directly in B
 ```
