@@ -14,10 +14,10 @@ _Own method or const_ means a method or const that is defined directly in the ca
 
 ```ruby
 ##
-# cd convenient_service
-# task playground
+# @example Open interactive Ruby console with already loaded convenient_service and try to check the following code:
+#   cd convenient_service
+#   task playground
 #
-
 module A
   FOO = :foo
 
