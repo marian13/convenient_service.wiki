@@ -1,6 +1,6 @@
 # Static
 
-_Static dependencies_ are dependencies that are always loaded whenever `require "convenient_service"` is called.
+_Static dependencies_ are dependencies that are always loaded whenever `require "convenient_service"` is called. The lib is not functional without them.
 
 ## Built-in (Ruby standard library)
 
