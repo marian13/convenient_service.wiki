@@ -35,4 +35,6 @@ ConvenientService::Utils::Module::GetOwnConst.call(A::B, :BAR)
 
 ## Static dependencies
 
-[Static dependencies](https://github.com/marian13/convenient_service/wiki/Docs:-Dependencies#static) are dependencies that are always loaded whenever `require "convenient_service"` is called. The lib is not functional without them.
+[Static dependencies](https://github.com/marian13/convenient_service/wiki/Docs:-Dependencies#static) are dependencies that are always loaded whenever `require "convenient_service"` is called.
+
+The lib is not functional without them.
