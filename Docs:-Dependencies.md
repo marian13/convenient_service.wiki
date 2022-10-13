@@ -60,7 +60,7 @@ ConvenientService::Dependencies.require_assigns_attributes_in_constructor_using_
 
 ---
 
-**NOTE:** The latest state of dependencies can be found in [convenient_service.gemspec]() and [lib/convenient_service/dependencies.rb]()
+**NOTE:** The latest dependencies can be found in [convenient_service.gemspec](https://github.com/marian13/convenient_service/blob/main/convenient_service.gemspec) and [lib/convenient_service/dependencies.rb](https://github.com/marian13/convenient_service/blob/main/lib/convenient_service/dependencies.rb).
 
 
 
