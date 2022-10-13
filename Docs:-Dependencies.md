@@ -17,3 +17,12 @@
 | - | - | - |
 | ActiveSupport::Concern | [GitHub](https://github.com/rails/rails/blob/v7.0.3.1/activesupport/lib/active_support/concern.rb) | [Docs](https://api.rubyonrails.org/v7.0.3/classes/ActiveSupport/Concern.html) |
 | ruby-middleware | [GitHub](https://github.com/Ibsciss/ruby-middleware/tree/v0.4.2) | [Docs](https://github.com/Ibsciss/ruby-middleware/tree/v0.4.2#middleware) |
+
+## Dynamic
+
+---
+
+**NOTE:** The latest state of dependencies can be found in [lib/convenient_service/dependencies.rb]()
+
+
+
