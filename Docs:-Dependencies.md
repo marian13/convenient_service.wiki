@@ -20,7 +20,7 @@
 
 ## Dynamic
 
-###
+### Built-in (Ruby standard library)
 
 | | | |
 | - | - | - |
@@ -40,7 +40,7 @@
 | Active Model | [GitHub](https://github.com/rails/rails/tree/main/activemodel) | [Docs](https://api.rubyonrails.org/classes/ActiveModel/Model.html) |
 | dry-initializer | [GitHub](https://github.com/dry-rb/dry-initializer) | [Docs](https://dry-rb.org/gems/dry-initializer/3.0/) |
 | dry-validation | [GitHub](https://github.com/dry-rb/dry-validation) | [Docs](https://dry-rb.org/gems/dry-validation/1.8/) |
-| awesome_print | [GitHub](https://github.com/awesome-print/awesome_print) | [Docs](https://github.com/awesome-print/awesome_print#usage) |
+| Awesome Print | [GitHub](https://github.com/awesome-print/awesome_print) | [Docs](https://github.com/awesome-print/awesome_print#usage) |
 | Byebug | [GitHub](https://github.com/deivid-rodriguez/byebug) | [Docs](https://github.com/deivid-rodriguez/byebug/blob/master/GUIDE.md) |
 | Paint | [GitHub](https://github.com/janlelis/paint) | [Docs](https://github.com/janlelis/paint#usage) |
 | Rouge | [GitHub](https://github.com/rouge-ruby/rouge) | [Docs](https://github.com/rouge-ruby/rouge#usage) |
