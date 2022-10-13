@@ -45,7 +45,7 @@
 | Paint | [GitHub](https://github.com/janlelis/paint) | [Docs](https://github.com/janlelis/paint#usage) |
 | Rouge | [GitHub](https://github.com/rouge-ruby/rouge) | [Docs](https://github.com/rouge-ruby/rouge#usage) |
 | method_source | [GitHub](https://github.com/banister/method_source) | [Docs](https://github.com/banister/method_source#example-display-method-source) |
-| progressbar | [GitHub](https://github.com/jfelchner/ruby-progressbar) | [Docs](https://github.com/jfelchner/ruby-progressbar/wiki) |
+| Ruby/ProgressBar | [GitHub](https://github.com/jfelchner/ruby-progressbar) | [Docs](https://github.com/jfelchner/ruby-progressbar/wiki) |
 
 ---
 
