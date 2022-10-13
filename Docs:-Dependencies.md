@@ -11,7 +11,7 @@
 | Logger | [GitHub](https://github.com/ruby/logger) | [Docs](https://ruby-doc.org/stdlib-2.7.0/libdoc/logger/rdoc/Logger.html) |
 | Singleton | [GitHub](https://github.com/ruby/singleton) | [Docs](https://ruby-doc.org/stdlib-2.7.0/libdoc/singleton/rdoc/Singleton.html) 
 
-### Extractions (Forked external dependencies)
+### Extractions
 
 | | | |
 | - | - | - |
@@ -20,9 +20,36 @@
 
 ## Dynamic
 
+###
+
+| | | |
+| - | - | - |
+| Tempfile | [GitHub](https://github.com/ruby/tempfile) | [Docs](https://ruby-doc.org/stdlib-2.7.0/libdoc/tempfile/rdoc/Tempfile.html) |
+
+### Extractions
+
+| | | |
+| - | - | - |
+| Byebug syntax highlighting | [GitHub Gist](https://gist.github.com/marian13/5dade20a431d7254db30e543167058ce) | [Docs](https://gist.github.com/marian13/5dade20a431d7254db30e543167058ce#byebug-syntax-highlighting-works-for-v1000-and-higher) |
+
+
+### External dependencies
+
+| | | |
+| - | - | - |
+| Active Model | [GitHub](https://github.com/rails/rails/tree/main/activemodel) | [Docs](https://api.rubyonrails.org/classes/ActiveModel/Model.html) |
+| dry-initializer | [GitHub](https://github.com/dry-rb/dry-initializer) | [Docs](https://dry-rb.org/gems/dry-initializer/3.0/) |
+| dry-validation | [GitHub](https://github.com/dry-rb/dry-validation) | [Docs](https://dry-rb.org/gems/dry-validation/1.8/) |
+| awesome_print | [GitHub](https://github.com/awesome-print/awesome_print) | [Docs](https://github.com/awesome-print/awesome_print#usage) |
+| Byebug | [GitHub](https://github.com/deivid-rodriguez/byebug) | [Docs](https://github.com/deivid-rodriguez/byebug/blob/master/GUIDE.md) |
+| Paint | [GitHub](https://github.com/janlelis/paint) | [Docs](https://github.com/janlelis/paint#usage) |
+| Rouge | [GitHub](https://github.com/rouge-ruby/rouge) | [Docs](https://github.com/rouge-ruby/rouge#usage) |
+| method_source | [GitHub](https://github.com/banister/method_source) | [Docs](https://github.com/banister/method_source#example-display-method-source) |
+| progressbar | [GitHub](https://github.com/jfelchner/ruby-progressbar) | [Docs](https://github.com/jfelchner/ruby-progressbar/wiki) |
+
 ---
 
-**NOTE:** The latest state of dependencies can be found in [lib/convenient_service/dependencies.rb]()
+**NOTE:** The latest state of dependencies can be found in [convenient_service.gemspec]() and [lib/convenient_service/dependencies.rb]()
 
 
 
