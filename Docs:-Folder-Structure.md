@@ -4,7 +4,7 @@
 
 This is the first file that is loaded when `require "convenient_service"` is called.
 
-Responsible for loading lib dependencies, its internal tools, utilities, core, default plugins, and configs.
+Responsible for loading lib dependencies, internal tools, utilities, its core, default plugins, and configs.
 
 [`source`](https://github.com/marian13/convenient_service/blob/main/lib/convenient_service.rb)
 
