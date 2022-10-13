@@ -2,6 +2,8 @@
 
 ## Static
 
+_Static dependencies_ are dependencies that are always loaded whenever `require "convenient_service"` is called.
+
 ### Built-in (Ruby standard library)
 
 | | | |
@@ -19,6 +21,15 @@
 | ruby-middleware | [GitHub](https://github.com/Ibsciss/ruby-middleware/tree/v0.4.2) | [Docs](https://github.com/Ibsciss/ruby-middleware/tree/v0.4.2#middleware) |
 
 ## Dynamic
+
+_Dynamic dependencies_ are loaded on demand, for example, when a plugin that depends on them is required:
+
+```ruby
+##
+# Loads the plugin + "active_model"
+#
+ConvenientService::Dependencies.require_assigns_attributes_in_constructor_using_active_model_attribute_assignment
+```
 
 ### Built-in (Ruby standard library)
 
