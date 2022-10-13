@@ -4,4 +4,24 @@
 
 Responsible for loading lib [static dependencies](https://github.com/marian13/convenient_service/wiki/Docs:-Dependencies#static), its internal tools, utilities, core, default plugins, and configs.
 
+## convenient_service/lib/convenient_service/dependencies.rb
+
+Contains `require` method that may load plugins and their dependencies that are not used by default.
+
+For example:
+
+```ruby
+ConvenientService::Dependencies.require_has_attributes_using_active_model_attributes
+
+ConvenientService::Dependencies.require_assigns_attributes_in_constructor_using_dry_initializer
+```  
+
+Also, it has some debugging or RSpec-specific helpers.
+
+```
+ConvenientService::Dependencies.require_development_tools
+
+ConvenientService::Dependencies.require_rspec_extentions
+```
+
 
