@@ -6,6 +6,8 @@ This is the first file that is loaded when `require "convenient_service"` is cal
 
 Responsible for loading lib [static dependencies](https://github.com/marian13/convenient_service/wiki/Docs:-Dependencies#static), its internal tools, utilities, core, default plugins, and configs.
 
+[`source`](https://github.com/marian13/convenient_service/blob/main/lib/convenient_service.rb)
+
 ## convenient_service/lib/convenient_service/dependencies.rb
 
 Loads [static dependencies](https://github.com/marian13/convenient_service/wiki/Development:-Glossary#static-dependencies).
@@ -30,4 +32,4 @@ ConvenientService::Dependencies.require_rspec_extentions
 ConvenientService::Dependencies.require_rails_examples
 ```
 
-
+[`source`](https://github.com/marian13/convenient_service/blob/main/lib/convenient_service/dependencies.rb)
