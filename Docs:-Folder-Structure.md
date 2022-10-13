@@ -18,7 +18,7 @@ ConvenientService::Dependencies.require_assigns_attributes_in_constructor_using_
 
 Also, it has some debugging or RSpec-specific helpers.
 
-```
+```ruby
 ConvenientService::Dependencies.require_development_tools
 
 ConvenientService::Dependencies.require_rspec_extentions
