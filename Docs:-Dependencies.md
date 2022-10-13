@@ -1,5 +1,3 @@
-# Dependencies
-
 ## Static
 
 _Static dependencies_ are dependencies that are always loaded whenever `require "convenient_service"` is called.
