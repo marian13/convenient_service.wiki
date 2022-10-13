@@ -1,8 +1,8 @@
-## Static
+# Static
 
 _Static dependencies_ are dependencies that are always loaded whenever `require "convenient_service"` is called.
 
-### Built-in (Ruby standard library)
+## Built-in (Ruby standard library)
 
 | | | |
 | - | - | - |
@@ -11,14 +11,14 @@ _Static dependencies_ are dependencies that are always loaded whenever `require 
 | Logger | [GitHub](https://github.com/ruby/logger) | [Docs](https://ruby-doc.org/stdlib-2.7.0/libdoc/logger/rdoc/Logger.html) |
 | Singleton | [GitHub](https://github.com/ruby/singleton) | [Docs](https://ruby-doc.org/stdlib-2.7.0/libdoc/singleton/rdoc/Singleton.html) 
 
-### Extractions
+## Extractions
 
 | | | |
 | - | - | - |
 | ActiveSupport::Concern | [GitHub](https://github.com/rails/rails/blob/v7.0.3.1/activesupport/lib/active_support/concern.rb) | [Docs](https://api.rubyonrails.org/v7.0.3/classes/ActiveSupport/Concern.html) |
 | ruby-middleware | [GitHub](https://github.com/Ibsciss/ruby-middleware/tree/v0.4.2) | [Docs](https://github.com/Ibsciss/ruby-middleware/tree/v0.4.2#middleware) |
 
-## Dynamic
+# Dynamic
 
 _Dynamic dependencies_ are loaded on demand, for example, when a plugin that depends on them is required:
 
@@ -29,20 +29,19 @@ _Dynamic dependencies_ are loaded on demand, for example, when a plugin that dep
 ConvenientService::Dependencies.require_assigns_attributes_in_constructor_using_active_model_attribute_assignment
 ```
 
-### Built-in (Ruby standard library)
+## Built-in (Ruby standard library)
 
 | | | |
 | - | - | - |
 | Tempfile | [GitHub](https://github.com/ruby/tempfile) | [Docs](https://ruby-doc.org/stdlib-2.7.0/libdoc/tempfile/rdoc/Tempfile.html) |
 
-### Extractions
+## Extractions
 
 | | | |
 | - | - | - |
 | Byebug syntax highlighting | [GitHub Gist](https://gist.github.com/marian13/5dade20a431d7254db30e543167058ce) | [Docs](https://gist.github.com/marian13/5dade20a431d7254db30e543167058ce#byebug-syntax-highlighting-works-for-v1000-and-higher) |
 
-
-### External dependencies
+## External dependencies
 
 | | | |
 | - | - | - |
