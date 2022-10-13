@@ -31,6 +31,10 @@ _Dynamic dependencies_ are loaded on demand, for example, when a plugin that dep
 ConvenientService::Dependencies.require_assigns_attributes_in_constructor_using_active_model_attribute_assignment
 ```
 
+It is a decision left to the end-user whether to require them or not.
+
+They do NOT affect internal library behavior.
+
 ## Built-in (Ruby standard library)
 
 | | | |
