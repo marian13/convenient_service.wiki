@@ -2,6 +2,12 @@
 
 This glossary makes sense only in the context of this library. Do not use it as an authoritative source for term definitions outside of [convenient_service](https://github.com/marian13/convenient_service). Thanks.
 
+## Dynamic dependencies
+
+[Dynamic dependencies](https://github.com/marian13/convenient_service/wiki/Docs:-Dependencies#dynamic) are dependencies that can be loaded on demand by the end-user when a plugin that depends on them is required. 
+
+The lib is completely functional without them.
+
 ## Own method, own const
 
 _Own method or const_ means a method or const that is defined directly in the caller class. For example:
