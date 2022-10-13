@@ -26,7 +26,7 @@ _Dynamic dependencies_ are loaded on demand, for example, when a plugin that dep
 
 ```ruby
 ##
-# Loads the plugin + "active_model"
+# Loads the plugin + "active_model".
 #
 ConvenientService::Dependencies.require_assigns_attributes_in_constructor_using_active_model_attribute_assignment
 ```
