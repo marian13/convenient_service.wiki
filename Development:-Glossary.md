@@ -43,9 +43,9 @@ The lib is NOT functional without them.
 
 An _util_ is a [pure function](https://en.wikipedia.org/wiki/Pure_function) that [does exactly one thing](https://en.wikipedia.org/wiki/Unix_philosophy#Do_One_Thing_and_Do_It_Well).
 
-In a general case, util should be easily extracted and reused in different projects (so they should be context-independent as well).
+In a general case, it should be easy to extract and reuse utils in the different projects (so they should be context-independent as well).
 
-For example, it is a relatively common task to look for the last item in an array that matches a condition, but Ruby's [Array](https://ruby-doc.org/core-2.7.0/Array.html) and [Enumerable](https://ruby-doc.org/core-2.7.0/Enumerable.html) have no built-in methods.
+For example, it is a relatively common task to look for the last item in an array that matches a condition, but Ruby's [Array](https://ruby-doc.org/core-2.7.0/Array.html) and [Enumerable](https://ruby-doc.org/core-2.7.0/Enumerable.html) have no built-in methods for that.
 
 Such a case is a great candidate for util:
 
