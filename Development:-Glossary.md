@@ -41,7 +41,7 @@ The lib is NOT functional without them.
 
 ## Support
 
-_Support_ class, module, or concern is a behavior that is very similar to util by its nature, it also does one logical thing and should be easily extractable between projects, but it can NOT be expressed as a [pure function](https://en.wikipedia.org/wiki/Pure_function).
+_Support_ class, module, or concern is a behavior that is very similar to [util](https://github.com/marian13/convenient_service/wiki/Development:-Glossary#utils) by its nature, it also does one logical thing and should be easily extractable between projects, but it can NOT be expressed as a [pure function](https://en.wikipedia.org/wiki/Pure_function).
 
 Check [convenient_service/lib/convenient_service/support](https://github.com/marian13/convenient_service/tree/main/lib/convenient_service/support) for examples.
 
