@@ -36,4 +36,6 @@ ConvenientService::Dependencies.require_rails_examples
 
 ## convenient_service/lib/convenient_service/utils.rb
 
+Loads [utils](https://github.com/marian13/convenient_service/wiki/Development:-Glossary#utils).
+
 [`source`](https://github.com/marian13/convenient_service/blob/main/lib/convenient_service/utils.rb)
