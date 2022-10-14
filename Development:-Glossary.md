@@ -39,6 +39,14 @@ ConvenientService::Utils::Module.get_own_const(A::B, :BAR)
 
 The lib is NOT functional without them.
 
+## Support
+
+_Support_ is a behavior that is very similar to util by its nature, it also should be easily extractable between projects, but it can NOT be expressed as a [pure function](https://en.wikipedia.org/wiki/Pure_function).
+
+Usually, it is a Class, Module, or Concern.
+
+Check [convenient_service/lib/convenient_service/support](https://github.com/marian13/convenient_service/tree/main/lib/convenient_service/support) for examples.
+
 ## Utils
 
 An _util_ is a [pure function](https://en.wikipedia.org/wiki/Pure_function) that [does exactly one thing](https://en.wikipedia.org/wiki/Unix_philosophy#Do_One_Thing_and_Do_It_Well).
