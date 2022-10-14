@@ -81,5 +81,11 @@ module ConvenientService
   end
 end
 
-ConvenientService::Utils::Array.find_last([1, 2, 3, 4, 5]) { |item| item % 2 == 0 }
+array = [1, 2, 3, 4, 5]
+
+array.find { |item| item % 2 == 0 }
+# => 2
+
+ConvenientService::Utils::Array.find_last(array) { |item| item % 2 == 0 }
+# => 4
 ```
