@@ -36,4 +36,4 @@ ConvenientService::Dependencies.require_rails_examples
 
 ## convenient_service/lib/convenient_service/utils.rb
 
-[source](https://github.com/marian13/convenient_service/tree/main/lib/convenient_service)/utils.rb
+[`source`](https://github.com/marian13/convenient_service/tree/main/lib/convenient_service)
