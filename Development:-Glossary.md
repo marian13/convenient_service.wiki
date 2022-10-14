@@ -43,5 +43,43 @@ The lib is NOT functional without them.
 
 An _util_ is a [pure function](https://en.wikipedia.org/wiki/Pure_function) that does exactly one thing.
 
-In a general case, util can be easily extracted and reused in different projects.
+In a general case, util should be easily extracted and reused in different projects (so they should be context-independent as well).
 
+For example, it is a relatively common task to look for the last item in an array that matches a condition, but Ruby's [Array](https://ruby-doc.org/core-2.7.0/Array.html) and [Enumerable](https://ruby-doc.org/core-2.7.0/Enumerable.html) have no built-in methods.
+
+Such a case is a great candidate for util:
+
+```ruby
+module ConvenientService
+  module Utils
+    module Array
+      class FindLast < Support::Command
+        attr_reader :array, :block
+
+        def initialize(array, &block)
+          @array = array
+          @block = block
+        end
+
+        def call
+          array.reverse.find(&block)
+        end
+      end
+    end
+  end
+end
+
+module ConvenientService
+  module Utils
+    module Array
+      class << self
+        def find_last(...)
+          FindLast.call(...)
+        end
+      end
+    end
+  end
+end
+
+ConvenientService::Utils::Array.find_last([1, 2, 3, 4, 5]) { |item| item % 2 == 0 }
+```
