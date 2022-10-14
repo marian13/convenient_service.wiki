@@ -38,3 +38,7 @@ ConvenientService::Utils::Module.get_own_const(A::B, :BAR)
 [Static dependencies](https://github.com/marian13/convenient_service/wiki/Docs:-Dependencies#static) are dependencies that are always loaded whenever `require "convenient_service"` is called.
 
 The lib is NOT functional without them.
+
+## Utils
+
+An _util_ is a [pure function](https://en.wikipedia.org/wiki/Pure_function) that does exactly one thing.
