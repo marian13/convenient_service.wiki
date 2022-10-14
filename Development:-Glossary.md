@@ -41,7 +41,7 @@ The lib is NOT functional without them.
 
 ## Utils
 
-An _util_ is a [pure function](https://en.wikipedia.org/wiki/Pure_function) that does exactly one thing.
+An _util_ is a [pure function](https://en.wikipedia.org/wiki/Pure_function) that [does exactly one thing](https://en.wikipedia.org/wiki/Unix_philosophy#Do_One_Thing_and_Do_It_Well).
 
 In a general case, util should be easily extracted and reused in different projects (so they should be context-independent as well).
 
