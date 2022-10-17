@@ -2,6 +2,10 @@
 
 This glossary makes sense only in the context of this library. Do not use it as an authoritative source for term definitions outside of [convenient_service](https://github.com/marian13/convenient_service). Thanks.
 
+## Concern
+
+**TODO**
+
 ## Dynamic dependencies
 
 [Dynamic dependencies](https://github.com/marian13/convenient_service/wiki/Docs:-Dependencies#dynamic) are dependencies that can be loaded on demand by the end-user when a plugin that depends on them is required. 
@@ -33,11 +37,31 @@ ConvenientService::Utils::Module.get_own_const(A::B, :BAR)
 # :bar (value of A::B::BAR), since BAR is defined directly in B
 ```
 
+## Method step
+
+**TODO**
+
+## Middleware
+
+**TODO**
+
+## Plugin
+
+**TODO**
+
 ## Static dependencies
 
 [Static dependencies](https://github.com/marian13/convenient_service/wiki/Docs:-Dependencies#static) are dependencies that are always loaded whenever `require "convenient_service"` is called.
 
 The lib is NOT functional without them.
+
+## Service
+
+**TODO**
+
+## Step
+
+**TODO**
 
 ## Support
 
