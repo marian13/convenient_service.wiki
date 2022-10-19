@@ -8,7 +8,7 @@ This glossary makes sense only in the context of this library. Do not use it as 
 
 ## Dynamic dependencies
 
-[Dynamic dependencies](https://github.com/marian13/convenient_service/wiki/Docs:-Dependencies#dynamic) are dependencies that can be loaded on demand by the end-user when a plugin that depends on them is required. 
+[Dynamic dependencies](https://github.com/marian13/convenient_service/wiki/Docs:-Dependencies#dynamic) are dependencies that can be loaded on demand by the end-user when a plugin that depends on them is required.
 
 The lib is completely functional without them.
 

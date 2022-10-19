@@ -11,7 +11,7 @@
 **When (does it happen)?**
 
 When executing any new file from `bin` folder for the first time.
- 
+
 **How (to resolve it)?**
 
 Run a command like the following:
@@ -24,4 +24,4 @@ chmod +x bin/confirm
 **Sources (that helped to resolve the issue)?**
 
 - [chmod at linux.die.net](https://linux.die.net/man/1/chmod)
-- [chmod at SS64](https://ss64.com/osx/chmod.html) 
+- [chmod at SS64](https://ss64.com/osx/chmod.html)

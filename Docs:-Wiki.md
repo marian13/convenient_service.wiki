@@ -1,6 +1,6 @@
 # Modifying wiki pages locally
 
-Clone the wiki repository to your computer. 
+Clone the wiki repository to your computer.
 
 ```bash
 git clone https://github.com/marian13/convenient_service.wiki.git

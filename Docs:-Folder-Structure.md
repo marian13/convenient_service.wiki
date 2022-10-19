@@ -20,7 +20,7 @@ For example:
 ConvenientService::Dependencies.require_has_attributes_using_active_model_attributes
 
 ConvenientService::Dependencies.require_assigns_attributes_in_constructor_using_dry_initializer
-```  
+```
 
 Also, it has some debugging or RSpec-specific helpers, pseudo-real-world examples for integration testing, etc.
 

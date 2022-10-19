@@ -21,7 +21,7 @@
   ```
 
 - Navigate to it.
-  
+
   ```bash
   cd convenient_service
   ```
@@ -40,7 +40,7 @@
   task playground
   ```
 
-  or 
+  or
 
   ```bash
   task playground:standard
@@ -147,7 +147,7 @@
   ```bash
   task rspec -- spec/lib/convenient_service/configs/standard_spec.rb
   ```
- 
+
   ```bash
   task rspec:rails_5.2 -- spec/lib/convenient_service/configs/standard_spec.rb
   ```
