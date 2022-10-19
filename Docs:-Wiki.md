@@ -1,6 +1,6 @@
 # Modifying wiki pages locally
 
-Clone the wiki repository ([prefer ssh over https](https://mariankostyk.com/how-to-fix-github-error-support-for-password-authentication-was-removed-on-august-13-2021)).
+Clone the wiki repository ([prefer SSH over HTTPS](https://mariankostyk.com/how-to-fix-github-error-support-for-password-authentication-was-removed-on-august-13-2021)).
 
 ```bash
 git clone git@github.com:marian13/convenient_service.wiki.git
