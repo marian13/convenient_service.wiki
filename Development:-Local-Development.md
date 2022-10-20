@@ -94,6 +94,10 @@
   task rubocop
   ```
 
+  ```bash
+  alias tl="task lint"
+  ```
+
 - Lint a single file by [Rubocop](https://github.com/rubocop/rubocop).
   ```bash
   task rubocop -- task rubocop -- lib/convenient_service/configs/standard.rb
