@@ -107,6 +107,10 @@
   task rspec
   ```
 
+  ```bash
+  alias tr="task rspec"
+  ```
+
 - Run Standard specs.
 
   ```bash
@@ -150,6 +154,11 @@
 
   ```bash
   task rspec:rails_5.2 -- spec/lib/convenient_service/configs/standard_spec.rb
+  ```
+
+- Run a single spec.
+  ```bash
+  task rspec -- spec/lib/convenient_service/configs/standard_spec.rb:91
   ```
 
 # Coverage
