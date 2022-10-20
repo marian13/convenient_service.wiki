@@ -98,6 +98,10 @@
   alias tl="task lint"
   ```
 
+  ```bash
+  tl
+  ```
+
 - Lint a single file by [Rubocop](https://github.com/rubocop/rubocop).
   ```bash
   task rubocop -- task rubocop -- lib/convenient_service/configs/standard.rb
@@ -113,6 +117,10 @@
 
   ```bash
   alias tr="task rspec"
+  ```
+  
+  ```bash
+  tr
   ```
 
 - Run Standard specs.
