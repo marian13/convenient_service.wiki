@@ -63,7 +63,7 @@ The lib is NOT functional without them.
 
 - "[Sequence diagrams](https://mermaid-js.github.io/mermaid/#/sequenceDiagram?id=sequence-diagrams)" by [mermaid](https://mermaid-js.github.io/mermaid/#/) (a tool to create diagrams in [Markdown](https://www.markdownguide.org/)-inspired text definitions).
 
-- "[Unified Modeling Language (UML) | Sequence Diagrams](https://www.geeksforgeeks.org/unified-modeling-language-uml-sequence-diagrams/)" by geeksforgeeks.
+- "[Unified Modeling Language (UML) | Sequence Diagrams](https://www.geeksforgeeks.org/unified-modeling-language-uml-sequence-diagrams/)" by GeeksForGeeks.
 
 - "[Explore the UML sequence diagram](https://developer.ibm.com/articles/the-sequence-diagram/)" by IBM developer.
 
