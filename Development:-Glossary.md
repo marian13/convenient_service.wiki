@@ -61,9 +61,13 @@ The lib is NOT functional without them.
 
 **Sources**:
 
-- [Sequence diagrams by mermaid](https://mermaid-js.github.io/mermaid/#/sequenceDiagram?id=sequence-diagrams) ([mermaid](https://mermaid-js.github.io/mermaid/#/) is a tool to create diagrams in a similar way how [markdown](https://www.markdownguide.org/) works).
+- ["Sequence diagrams" by mermaid](https://mermaid-js.github.io/mermaid/#/sequenceDiagram?id=sequence-diagrams) ([mermaid](https://mermaid-js.github.io/mermaid/#/) is a tool to create diagrams in [Markdown](https://www.markdownguide.org/)-inspired text definitions).
 
-**Examples:
+- ["Unified Modeling Language (UML) | Sequence Diagrams](https://www.geeksforgeeks.org/unified-modeling-language-uml-sequence-diagrams/).
+
+- ["Explore the UML sequence diagram" by IBM developer](https://developer.ibm.com/articles/the-sequence-diagram/).
+
+**Examples:**
 
 - [Convenient Service method middlewares sequence diagram](https://marian13.github.io/static_content/convenient_service/diagrams/method_middlewares_sequence_diagram.html)
 
