@@ -1,8 +1,12 @@
-Please, check the following diagram in order to get a high-level overview of the `ConvenientService::Core` main parts:
+Check the following diagrams in order to get a high-level overview of the `ConvenientService::Core` design:
 
 - [Method Middlewares Sequence Diagram](https://marian13.github.io/static_content/convenient_service/diagrams/method_middlewares_sequence_diagram.html).
 
-Before diving into details, make sure you are familiar with the following concepts:
+- **TODO:** Config Commitment Sequence Diagram.
+
+Before you start, please, make sure you are familiar with the following concepts:
+
+- [Module#prepend](https://ruby-doc.org/core-2.7.0/Module.html#method-i-prepend).
 
 - [Decorator](https://refactoring.guru/design-patterns/decorator).
 
