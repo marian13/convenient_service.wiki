@@ -55,6 +55,18 @@ ConvenientService::Utils::Module.get_own_const(A::B, :BAR)
 
 The lib is NOT functional without them.
 
+## Sequence diagram
+
+> A Sequence diagram is an interaction diagram that shows how processes operate with one another and in what order.
+
+**Sources**:
+
+- [Sequence diagrams by mermaid](https://mermaid-js.github.io/mermaid/#/sequenceDiagram?id=sequence-diagrams) ([mermaid](https://mermaid-js.github.io/mermaid/#/) is a tool to create diagrams in a similar way how [markdown](https://www.markdownguide.org/) works).
+
+**Examples:
+
+- [Convenient Service method middlewares sequence diagram](https://marian13.github.io/static_content/convenient_service/diagrams/method_middlewares_sequence_diagram.html)
+
 ## Service
 
 **TODO**
