@@ -6,7 +6,7 @@ Before diving into details, make sure you are familiar with the following concep
 
 - [Decorator](https://refactoring.guru/design-patterns/decorator).
 
-- [Proxy](https://refactoring.guru/design-patterns/prooxy).
+- [Proxy](https://refactoring.guru/design-patterns/proxy).
 
 - [Chain of Responsibilty](https://refactoring.guru/design-patterns/chain-of-responsibility).
 
