@@ -104,7 +104,7 @@
 
 - Lint a single file by [Rubocop](https://github.com/rubocop/rubocop).
   ```bash
-  task rubocop -- task rubocop -- lib/convenient_service/configs/standard.rb
+  task rubocop -- lib/convenient_service/configs/standard.rb
   ```
 
 # Tests
