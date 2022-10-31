@@ -59,6 +59,7 @@ Here is some example plugins:
 - `caches_return_value`.
 - `has_result_steps`.
 - `raises_on_double_result`.
+- `wraps_result_in_db_transaction`.
 
 As their names state, each of them has a [Single Responsibility](https://en.wikipedia.org/wiki/Single-responsibility_principle) that is easy to understand with minimal context. 
 
