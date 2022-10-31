@@ -64,7 +64,7 @@ As their names state, each of them has a [Single Responsibility](https://en.wiki
 
 Plugins are grouped by the [broadness of their applicability](https://ludwig.guru/s/broadness+of+applicability).
 
-- [Common](https://github.com/marian13/convenient_service/blob/main/lib/convenient_service/common/plugins.rb) - can be applied to any type of entity, e.g: Service, Result, Step, Internals, etc.
+- [Common](https://github.com/marian13/convenient_service/blob/main/lib/convenient_service/common/plugins.rb) - can be applied to any type of entity, e.g: [Service, Result, Step, Internals](https://github.com/marian13/convenient_service/blob/main/lib/convenient_service/configs/standard.rb), etc.
 - [Service](https://github.com/marian13/convenient_service/blob/main/lib/convenient_service/service/plugins.rb) - plugins that make sense only in the service scope.
 - 
 
