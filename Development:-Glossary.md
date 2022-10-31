@@ -60,9 +60,13 @@ Here are some examples:
 - `has_result_steps`.
 - `raises_on_double_result`.
 
-As their names state, each of them has a [Single Responsibility](https://en.wikipedia.org/wiki/Single-responsibility_principle) that is easy to understand with the minimum of context. 
+As their names state, each of them has a [Single Responsibility](https://en.wikipedia.org/wiki/Single-responsibility_principle) that is easy to understand with minimal context. 
 
 Plugins are grouped by the [broadness of their applicability](https://ludwig.guru/s/broadness+of+applicability).
+
+- [Common](https://github.com/marian13/convenient_service/blob/main/lib/convenient_service/common/plugins.rb) - can be applied to any type of entity, e.g: Service, Result, Step, Internals, etc.
+- [Service](https://github.com/marian13/convenient_service/blob/main/lib/convenient_service/service/plugins.rb) - plugins that make sense only in the service scope.
+- 
 
 ## Static dependencies
 
