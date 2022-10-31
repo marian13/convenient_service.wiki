@@ -53,7 +53,7 @@ Actually, a plugin can be constructed only from a sole concern, or just from one
 
 The only requirement - it must strictly follow the [Separation of Concerns](https://en.wikipedia.org/wiki/Separation_of_concerns) principle.
 
-Here are some examples:
+Here is some example plugins:
 
 - `assigns_attributes_in_constructor`.
 - `caches_return_value`.
