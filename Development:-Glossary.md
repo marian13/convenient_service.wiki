@@ -62,6 +62,8 @@ Here are some examples:
 
 As their names state, each of them has a [Single Responsibility](https://en.wikipedia.org/wiki/Single-responsibility_principle) that is easy to understand with the minimum of context. 
 
+Plugins are grouped by the [broadness of their applicability](https://ludwig.guru/s/broadness+of+applicability).
+
 ## Static dependencies
 
 [Static dependencies](https://github.com/marian13/convenient_service/wiki/Docs:-Dependencies#static) are dependencies that are always loaded whenever `require "convenient_service"` is called.
