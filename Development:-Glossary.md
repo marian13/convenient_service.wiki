@@ -47,7 +47,20 @@ ConvenientService::Utils::Module.get_own_const(A::B, :BAR)
 
 ## Plugin
 
-**TODO**
+A plugin is a combination of concerns and middlewares in order to extend/modify/restrict the functionality of services and/or their parts. 
+
+Actually, a plugin can be constructed only from a sole concern, or just from one middleware.
+
+The only requirement - it must strictly follow the [Separation of Concerns](https://en.wikipedia.org/wiki/Separation_of_concerns) principle.
+
+Here are some examples:
+
+- `assigns_attributes_in_constructor`.
+- `caches_return_value`.
+- `has_result_steps`.
+- `raises_on_double_result`.
+
+As their names state, each of them has a [Single Responsibility](https://en.wikipedia.org/wiki/Single-responsibility_principle) that is easy to understand with the minimum of context. 
 
 ## Static dependencies
 
