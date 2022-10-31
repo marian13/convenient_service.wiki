@@ -66,7 +66,8 @@ Plugins are grouped by the [broadness of their applicability](https://ludwig.gur
 
 - [Common](https://github.com/marian13/convenient_service/blob/main/lib/convenient_service/common/plugins.rb) - can be applied to any type of entity, e.g: [Service, Result, Step, Internals](https://github.com/marian13/convenient_service/blob/main/lib/convenient_service/configs/standard.rb), etc.
 - [Service](https://github.com/marian13/convenient_service/blob/main/lib/convenient_service/service/plugins.rb) - plugins that make sense only in the service scope.
-- 
+- [Result](https://github.com/marian13/convenient_service/blob/main/lib/convenient_service/service/plugins/has_result/entities/result/plugins.rb) - same as previous, only for results.
+- [Internals](https://github.com/marian13/convenient_service/blob/main/lib/convenient_service/common/plugins/has_internals/entities/internals/plugins.rb) - effect of Service, Result, Step plugins may be visible to the end-user, while Internals plugins outcome is always hidden.
 
 ## Static dependencies
 
