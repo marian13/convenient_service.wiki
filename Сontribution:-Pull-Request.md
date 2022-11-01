@@ -32,7 +32,9 @@ CS-Y_conjunction_procs_evaluation
 
 ### Follow Conventional Commits for commit messages
 
-[Conventional Commits](https://www.conventionalcommits.org/en/v1.0.0/).
+- [Conventional Commits](https://www.conventionalcommits.org/en/v1.0.0/).
+
+- [Rules](https://github.com/conventional-changelog/commitlint/tree/master/%40commitlint/config-conventional#rules).
 
 Commit scope can be lib component like `feat(core)`, `refactor(utils)`, `fix(support)`, plugin name like `perf(has_result)`, `test(normalizes_env)`, file purpose - `docs(README)`, `chore(gemspec)`, etc.
 
