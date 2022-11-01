@@ -29,3 +29,11 @@ CS-8_methods_middlewares_callers_specs
 ```
 CS-Y_conjunction_procs_evaluation
 ```
+
+### Follow Conventional Commits for commit messages
+
+[Conventional Commits](https://www.conventionalcommits.org/en/v1.0.0/).
+
+Commit scope can be lib component like `feat(core)`, `refactor(utils)`, `fix(support)`, plugin name like `perf(has_result)`, `test(normalizes_env)`, file purpose - `docs(README)`, `chore(gemspec)`, etc.
+
+That is not so important if you create a new tag, but the meaning is important.
