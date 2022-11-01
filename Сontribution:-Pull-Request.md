@@ -40,4 +40,4 @@ CS-Y_conjunction_procs_evaluation
 
 Commit scope can be any lib component like in `feat(core)`, `refactor(utils)`, `fix(support)`, plugin names - `perf(has_result)`, `test(normalizes_env)`, file purpose - `docs(README)`, `chore(gemspec)`, etc.
 
-That is not so important if you create a new tag, but the meaning is important.
+That is not so important if you create a new tag, make sure the whole commit message makes sense.
