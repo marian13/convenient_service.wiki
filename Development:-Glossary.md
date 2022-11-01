@@ -70,6 +70,8 @@ Plugins are grouped by the [broadness of their applicability](https://ludwig.gur
 - [Result](https://github.com/marian13/convenient_service/blob/main/lib/convenient_service/service/plugins/has_result/entities/result/plugins.rb) - same as previous, but for results.
 - [Internals](https://github.com/marian13/convenient_service/blob/main/lib/convenient_service/common/plugins/has_internals/entities/internals/plugins.rb) - effect of Service, Result, Step plugins may be visible to the end-users, while Internals plugins outcome is always hidden.
 
+Plugins may depend on other plugins.
+
 ## Static dependencies
 
 [Static dependencies](https://github.com/marian13/convenient_service/wiki/Docs:-Dependencies#static) are dependencies that are always loaded whenever `require "convenient_service"` is called.
