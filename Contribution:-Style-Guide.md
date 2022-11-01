@@ -4,7 +4,7 @@ For example, it is sound pretty reasonable to extract `@__config__ ||= Entities:
 
 Prefer to do so almost all the time.
 
-But when a class is user-visible, create additional methods only when you expect the end-user to utilize them.
+But when a class/module is user-visible, create additional methods only when you expect the end user to utilize them.
 
 ```ruby
 module ConvenientService
