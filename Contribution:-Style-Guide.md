@@ -10,16 +10,10 @@ But when a class/module is user-visible, create additional methods only when you
 module ConvenientService
   module Core
     module ClassMethods
-      ##
-      # @see ConvenientService::Core::Entities::Config#concerns
-      #
       def concerns(...)
         (@__config__ ||= Entities::Config.new(klass: self)).concerns(...)
       end
 
-      ##
-      # @see ConvenientService::Core::Entities::Config#middlewares
-      #
       def middlewares(...)
         (@__config__ ||= Entities::Config.new(klass: self)).middlewares(...)
       end
