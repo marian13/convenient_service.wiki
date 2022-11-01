@@ -1,3 +1,35 @@
+### Do NOT pollute interfaces of user-facing classes by extra methods.
+
+For example, it is sound pretty reasonable to extract `@__config__ ||= Entities::Config.new(klass: self)` into `def config` method.
+
+Prefer to do so almost all the time.
+
+But when a class is user-visible, create additional methods only when you expect the end-user to utilize them.
+
+```ruby
+module ConvenientService
+  module Core
+    module ClassMethods
+      ##
+      # @see ConvenientService::Core::Entities::Config#concerns
+      #
+      def concerns(...)
+        (@__config__ ||= Entities::Config.new(klass: self)).concerns(...)
+      end
+
+      ##
+      # @see ConvenientService::Core::Entities::Config#middlewares
+      #
+      def middlewares(...)
+        (@__config__ ||= Entities::Config.new(klass: self)).middlewares(...)
+      end
+      
+      # ...
+    end
+  end
+end
+```
+
 ### Document method signatures
 
 Use [YARD tags](https://rubydoc.info/gems/yard/file/docs/Tags.md). For example:
