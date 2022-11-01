@@ -24,6 +24,8 @@ module ConvenientService
 end
 ```
 
+See [Wrap user-visible internal instance variables](https://github.com/marian13/convenient_service/wiki/Contribution:-Style-Guide#wrap-user-visible-internal-instance-variables-methods-and-arguments-with-double-underscores).
+
 ### Document method signatures
 
 Use [YARD tags](https://rubydoc.info/gems/yard/file/docs/Tags.md). For example:
