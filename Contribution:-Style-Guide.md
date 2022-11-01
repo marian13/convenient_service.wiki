@@ -1,3 +1,44 @@
+### Document method signatures
+
+Use [YARD tags](https://rubydoc.info/gems/yard/file/docs/Tags.md). For example:
+
+```ruby
+##
+# @param method_name [Symbol, String]
+# @param include_private [Boolean]
+# @return [Boolean]
+#
+def respond_to_missing?(method_name, include_private = false)
+  return true if singleton_class.method_defined?(method_name)
+
+  # ... 
+end
+```
+
+```ruby
+##
+# @param args [Array]
+# @param kwargs [Hash]
+# @param block [Proc]
+# @return [Object] Can be any type.
+#
+def next(*args, **kwargs, &block)
+  @stack.call(@env.merge(args: args, kwargs: kwargs, block: block))
+end
+```
+
+```ruby
+##
+# @return [Array]
+# @raise [ConvenientService::Utils::Array::Errors::NonIntegerIndex]
+#
+def call
+  ensure_valid_overrides!
+
+  # ...
+end
+```
+
 ### Wrap user-visible internal instance variables, methods, and arguments with double underscores
 
 That is needed to avoid possible [naming overlaps](https://github.com/rubocop/ruby-style-guide#prefer-__send__). 
