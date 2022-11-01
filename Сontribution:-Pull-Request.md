@@ -36,6 +36,8 @@ CS-Y_conjunction_procs_evaluation
 
 - [Rules](https://github.com/conventional-changelog/commitlint/tree/master/%40commitlint/config-conventional#rules).
 
-Commit scope can be lib component like `feat(core)`, `refactor(utils)`, `fix(support)`, plugin name like `perf(has_result)`, `test(normalizes_env)`, file purpose - `docs(README)`, `chore(gemspec)`, etc.
+- [The Angular convention](https://github.com/angular/angular/blob/22b96b9/CONTRIBUTING.md#-commit-message-guidelines).
+
+Commit scope can be any lib component like `feat(core)`, `refactor(utils)`, `fix(support)`, plugin name like `perf(has_result)`, `test(normalizes_env)`, file purpose - `docs(README)`, `chore(gemspec)`, etc.
 
 That is not so important if you create a new tag, but the meaning is important.
