@@ -1,4 +1,4 @@
-### Do NOT pollute interfaces of user-facing classes by extra methods.
+### Do NOT pollute interfaces of user-facing classes by extra methods
 
 For example, it is sound pretty reasonable to extract `@__config__ ||= Entities::Config.new(klass: self)` into `def config` method.
 
