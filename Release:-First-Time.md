@@ -23,13 +23,17 @@ https://github.com/svenfuchs/gem-release#gem-release
 
 <img width="720" alt="Screenshot 2022-11-05 at 00 55 18 copy" src="https://user-images.githubusercontent.com/22632866/200086426-5e91ceb1-a1a5-4ac9-a06d-fdef6d368db2.png">
 
-https://rubygems.org/
+
 
 <img width="720" alt="Screenshot 2022-11-05 at 00 41 41" src="https://user-images.githubusercontent.com/22632866/200086507-d2599623-53af-4252-b3e2-8ae38ad1a8ef.png">
 
 <img width="720" alt="Screenshot 2022-11-05 at 00 41 50" src="https://user-images.githubusercontent.com/22632866/200086569-d8567648-b843-433a-b446-e53adddc2d74.png">
 
+https://rubygems.org/
+
 <img width="720" alt="Screenshot 2022-11-05 at 01 06 27" src="https://user-images.githubusercontent.com/22632866/200087273-4fa8b1bd-200f-4b3a-b0f6-b8678fd24d6a.png">
+
+https://github.com/marian13/convenient_service
 
 <img width="720" alt="Screenshot 2022-11-05 at 00 42 42" src="https://user-images.githubusercontent.com/22632866/200086666-d53eb9f0-acdb-4cfb-8552-acfbda35648e.png">
 
