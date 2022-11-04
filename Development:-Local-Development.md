@@ -195,10 +195,24 @@
 
 # Release
 
-- Bump a new gem version, create a corresponding [git tag](https://git-scm.com/book/en/v2/Git-Basics-Tagging), push to GitHub and deploy to the [RubyGems](https://rubygems.org/) (using [gem-release](https://github.com/svenfuchs/gem-release))
+- Bump a new gem version, create a corresponding [git tag](https://git-scm.com/book/en/v2/Git-Basics-Tagging), and deploy to the [RubyGems](https://rubygems.org/) (using [gem-release](https://github.com/svenfuchs/gem-release))
+  
+  Check 
+
   ```bash
-  # TODO
+  task release:major
   ```
+
+  ```bash
+  task release:minor
+  ```
+
+  ```bash
+  task release:patch
+  ```
+  
+  Check [Release: New Version](https://github.com/marian13/convenient_service/wiki/Release:-New-Version) wiki for detailed info.
+
 
 # Docker
 
