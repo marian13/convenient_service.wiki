@@ -34,3 +34,6 @@
 
 <img width="720" alt="Screenshot 2022-11-05 at 01 10 03" src="https://user-images.githubusercontent.com/22632866/200087649-fc1c9765-1891-483f-a3b5-ff4b42b545de.png">
 
+<img width="720" alt="Screenshot 2022-11-05 at 01 30 45" src="https://user-images.githubusercontent.com/22632866/200088995-b960c03a-3b0a-448d-a98e-4ecd353cec74.png">
+
+
