@@ -1,4 +1,6 @@
-<img width="1392" alt="Screenshot 2022-11-05 at 01 00 58" src="https://user-images.githubusercontent.com/22632866/200086831-94cfc75f-69ce-491f-873d-14295dcabb50.png">
+<img width="720" alt="Screenshot 2022-11-05 at 01 00 58" src="https://user-images.githubusercontent.com/22632866/200086831-94cfc75f-69ce-491f-873d-14295dcabb50.png">
+
+<img width="720" alt="Screenshot 2022-11-05 at 01 02 29" src="https://user-images.githubusercontent.com/22632866/200086941-fec42ba0-a4f5-47b9-b91c-8ccd68f2a077.png">
 
 <img width="720" alt="Screenshot 2022-11-05 at 00 36 31" src="https://user-images.githubusercontent.com/22632866/200085986-977ccdcd-817a-4d55-a7c9-33606815087f.png">
 
