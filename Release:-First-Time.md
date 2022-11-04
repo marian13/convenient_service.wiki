@@ -1,10 +1,21 @@
+
+https://github.com/svenfuchs/gem-release#configuration
+
 <img width="720" alt="Screenshot 2022-11-05 at 01 00 58" src="https://user-images.githubusercontent.com/22632866/200086831-94cfc75f-69ce-491f-873d-14295dcabb50.png">
+
+https://github.com/svenfuchs/gem-release#gem-bump
 
 <img width="720" alt="Screenshot 2022-11-05 at 01 02 29" src="https://user-images.githubusercontent.com/22632866/200086941-fec42ba0-a4f5-47b9-b91c-8ccd68f2a077.png">
 
+https://guides.rubygems.org/command-reference/#gem-signout
+
 <img width="720" alt="Screenshot 2022-11-05 at 00 36 31" src="https://user-images.githubusercontent.com/22632866/200085986-977ccdcd-817a-4d55-a7c9-33606815087f.png">
 
+https://guides.rubygems.org/command-reference/#gem-signin
+
 <img width="720" alt="Screenshot 2022-11-05 at 00 37 54 copy" src="https://user-images.githubusercontent.com/22632866/200086104-7a054ae0-f78e-45a2-bd75-4bed29727bfb.png">
+
+https://guides.rubygems.org/command-reference/#gem-push
 
 <img width="720" alt="Screenshot 2022-11-05 at 00 40 44 copy" src="https://user-images.githubusercontent.com/22632866/200086279-96e193a9-9b46-46f4-9de1-33e72413d7b0.png">
 
