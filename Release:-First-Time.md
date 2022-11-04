@@ -19,7 +19,11 @@ https://guides.rubygems.org/command-reference/#gem-push
 
 <img width="720" alt="Screenshot 2022-11-05 at 00 40 44 copy" src="https://user-images.githubusercontent.com/22632866/200086279-96e193a9-9b46-46f4-9de1-33e72413d7b0.png">
 
+https://github.com/svenfuchs/gem-release#gem-release
+
 <img width="720" alt="Screenshot 2022-11-05 at 00 55 18 copy" src="https://user-images.githubusercontent.com/22632866/200086426-5e91ceb1-a1a5-4ac9-a06d-fdef6d368db2.png">
+
+https://rubygems.org/
 
 <img width="720" alt="Screenshot 2022-11-05 at 00 41 41" src="https://user-images.githubusercontent.com/22632866/200086507-d2599623-53af-4252-b3e2-8ae38ad1a8ef.png">
 
