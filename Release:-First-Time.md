@@ -35,11 +35,15 @@ https://rubygems.org/
 
 <img width="720" alt="Screenshot 2022-11-05 at 00 42 42" src="https://user-images.githubusercontent.com/22632866/200086666-d53eb9f0-acdb-4cfb-8552-acfbda35648e.png">
 
+https://git-scm.com/docs/git-push
+
 <img width="720" alt="Screenshot 2022-11-05 at 00 45 00" src="https://user-images.githubusercontent.com/22632866/200086652-a48309d0-892f-4bd5-b220-ac7d50818d2c.png">
 
 https://github.com/marian13/convenient_service
 
 <img width="720" alt="Screenshot 2022-11-05 at 00 46 29" src="https://user-images.githubusercontent.com/22632866/200086713-552c34e7-b503-4587-bd08-f0b1426cab82.png">
+
+https://git-scm.com/book/en/v2/Git-Basics-Tagging
 
 <img width="720" alt="Screenshot 2022-11-05 at 01 22 25" src="https://user-images.githubusercontent.com/22632866/200088484-1dc562da-4c46-4a5b-a1d6-5a30fe5891f4.png">
 
