@@ -12,6 +12,45 @@ This glossary makes sense only in the context of this library. Do not use it as 
 
 The lib is completely functional without them.
 
+## Foreign service, result
+
+A service or result that is external in the context of the current service.
+
+For example:
+
+```ruby
+class FirstService
+  # ...
+  def result
+  end
+end
+
+class SecondService
+  # ...
+  def result
+    first_service_result = FirstService.result
+    # ...
+  end
+end
+```
+
+The `FirstService` is the context of the `result` method of the `SecondService`.
+
+`SecondService` can adjust foreign service behavior in the following way:
+
+```ruby
+class SecondService
+  # ...
+  def result
+    first_service_result = result_of(FirstService)
+    # ...
+  end
+end
+```
+
+As a consequence, any registered middleware for `result_of` from the `SecondService` is also applied to the `FirstService` result.
+
+
 ## Own method, own const
 
 _Own method or const_ means a method or const that is defined directly in the caller class. For example:
