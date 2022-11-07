@@ -14,7 +14,7 @@ The lib is completely functional without them.
 
 ## Foreign service, result
 
-A service or result that is external in the context of the current service.
+A service or result that is external in the context of the current service is called _foreign_.
 
 For example:
 
