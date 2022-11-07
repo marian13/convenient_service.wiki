@@ -1,3 +1,3 @@
-Creation of [GitHub Releases](https://github.com/marian13/convenient_service/releases) and updates to [CHANGELOG.md](https://github.com/marian13/convenient_service/blob/main/CHANGELOG.md) are automated by [release-please](https://github.com/googleapis/release-please) and [release-please-action](https://github.com/google-github-actions/release-please-action)[release-please-action](https://github.com/google-github-actions/release-please-action).
+Creation of [GitHub Releases](https://github.com/marian13/convenient_service/releases) and updates to [CHANGELOG.md](https://github.com/marian13/convenient_service/blob/main/CHANGELOG.md) are automated by [release-please](https://github.com/googleapis/release-please) and [release-please-action](https://github.com/google-github-actions/release-please-action).
 
 To increase their accuracy and efficiency, make sure you are following the [Conventional Commits](https://www.conventionalcommits.org/en/v1.0.0/) specification.
