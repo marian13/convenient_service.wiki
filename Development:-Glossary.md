@@ -48,7 +48,7 @@ class SecondService
 end
 ```
 
-As a consequence, any registered middleware for `result_of` from the `SecondService` is also applied to the `FirstService` result.
+As a consequence, any registered middleware for `result_of` from the `SecondService` is also applied to the `FirstService#result`.
 
 
 ## Own method, own const
