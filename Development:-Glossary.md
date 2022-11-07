@@ -36,7 +36,7 @@ end
 
 The `FirstService` is foreign in the context of the `SecondService`.
 
-`SecondService` can adjust foreign service behavior in the following way:
+`SecondService` can adjust its foreign services behavior in the following way:
 
 ```ruby
 class SecondService
