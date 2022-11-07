@@ -34,7 +34,7 @@ class SecondService
 end
 ```
 
-The `FirstService` is the context of the `result` method of the `SecondService`.
+The `FirstService` is foreign in the context of the `result` method of the `SecondService`.
 
 `SecondService` can adjust foreign service behavior in the following way:
 
