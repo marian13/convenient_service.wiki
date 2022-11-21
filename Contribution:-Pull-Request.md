@@ -1,6 +1,6 @@
-### Follow the PR title pattern
+### Follow the branch name pattern
 
-Make sure your PR title matches the following [pattern](https://rubular.com/r/41EkH64489Nz81):
+Make sure your branch name matches the following [pattern](https://rubular.com/r/41EkH64489Nz81):
 
 ```
 CS-\d+_short_description
@@ -51,5 +51,5 @@ For example:
 - `add specs`,
 - `update docs`,
 - `introduce new plugin`,
-- `modify behaviour`,
+- `modify behavior`,
 - `delete outdated method`...
