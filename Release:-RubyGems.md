@@ -32,7 +32,13 @@
   task release
   ```
 
-- Congratulations! You have just released a new Convenient Service version to RubyGems.
+  <img width="720" alt="Screenshot 2022-11-29 at 20 40 38" src="https://user-images.githubusercontent.com/22632866/204619907-d0e34bd9-0f9a-47be-9ade-dbcf57d20570.png">
+
+  
+  <img width="720" alt="Screenshot 2022-11-29 at 20 40 42" src="https://user-images.githubusercontent.com/22632866/204619940-311f24b8-b282-4141-8edb-4c391e86bc8b.png">
+
+
+- Congratulations! You have just released a new [Convenient Service](https://github.com/marian13/convenient_service) [version](https://github.com/marian13/convenient_service/blob/main/lib/convenient_service/version.rb) to [RubyGems](https://rubygems.org/gems/convenient_service).
 
 
 
