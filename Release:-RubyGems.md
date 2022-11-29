@@ -1,6 +1,6 @@
 # How to release to RubyGems?
 
-- Make sure you are familiar with the [Release: Automation](https://github.com/marian13/convenient_service/wiki/Release:-Automation).
+- Make sure you are familiar with the [Release: Automation](https://github.com/marian13/convenient_service/wiki/Release:-Automation) wiki.
 
 - Open a [release PR](https://github.com/marian13/convenient_service/pulls?q=is%3Apr+release).
 
