@@ -6,8 +6,6 @@
 
   <img width="720" alt="Screenshot 2022-11-29 at 20 57 40" src="https://user-images.githubusercontent.com/22632866/204621278-3a00c7f5-7a22-4c28-a114-76c9cf562b96.png">
 
-- Read its description carefully.
-
 - Remove unnecessary commit messages from the release PR description.
 
 - Remove unnecessary commit messages from `CHANGELOG.md` (you can do it even in the GitHub web editor). 
