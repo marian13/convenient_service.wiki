@@ -2,6 +2,16 @@
 
 - Make sure you are familiar with the [Release: GitHub Release and CHANGELOG](https://github.com/marian13/convenient_service/wiki/Release:-GitHub-Release-and-CHANGELOG).
 
+- Open a release PR.
+
+- Read its description carefully.
+
+- Remove unnecessary commit messages from the release PR description.
+
+- Remove unnecessary commit messages from `CHANGELOG.md` (you can do it even in the GitHub web editor). 
+
+- Merge the release PR.
+
 - Navigate to the project folder locally.
   ```bash
   cd ~/Projects/convenient_service
