@@ -29,7 +29,7 @@
   git pull -u origin main
   ```
 
-- Run `task release`.
+- Run `task release` (it uses [gem-release](https://github.com/svenfuchs/gem-release) under the hood).
   ```
   task release
   ```
