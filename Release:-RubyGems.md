@@ -2,7 +2,7 @@
 
 - Make sure you are familiar with the [Release: GitHub Release and CHANGELOG](https://github.com/marian13/convenient_service/wiki/Release:-GitHub-Release-and-CHANGELOG).
 
-- Open a release PR.
+- Open a [release PR](https://github.com/marian13/convenient_service/pulls?q=is%3Apr+release).
 
 - Read its description carefully.
 
