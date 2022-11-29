@@ -1,4 +1,4 @@
-Maintenance of [GitHub Releases](https://github.com/marian13/convenient_service/releases) and [CHANGELOG.md](https://github.com/marian13/convenient_service/blob/main/CHANGELOG.md) is automated by [release-please](https://github.com/googleapis/release-please) and [release-please-action](https://github.com/google-github-actions/release-please-action).
+Maintenance of [GitHub Releases](https://github.com/marian13/convenient_service/releases), [git tags](https://git-scm.com/docs/git-tag), [version.rb](https://github.com/marian13/convenient_service/blob/main/lib/convenient_service/version.rb) and [CHANGELOG.md](https://github.com/marian13/convenient_service/blob/main/CHANGELOG.md) is automated by [release-please](https://github.com/googleapis/release-please) and [release-please-action](https://github.com/google-github-actions/release-please-action).
 
 - Merges to the `main` branch may create/update a [release PR](https://github.com/googleapis/release-please#whats-a-release-pr).
 
@@ -6,7 +6,7 @@ Maintenance of [GitHub Releases](https://github.com/marian13/convenient_service/
 
   <img width="720" alt="Screenshot 2022-11-29 at 21 10 12" src="https://user-images.githubusercontent.com/22632866/204624471-346172da-6e1f-4643-8dcc-db135107c16e.png">
 
-- Once the release PR is merged `CHANGELOG.md` and `version.rb` are updated.
+- Also `CHANGELOG.md` and `version.rb` are updated.
 
   <img width="720" alt="Screenshot 2022-11-29 at 21 18 09" src="https://user-images.githubusercontent.com/22632866/204625484-d678b326-400f-4113-bc9c-f0a488243285.png">
 
