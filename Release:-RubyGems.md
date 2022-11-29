@@ -1,6 +1,6 @@
 # How to release to RubyGems?
 
-- Make sure you are familiar with the [Release: GitHub Release and CHANGELOG](https://github.com/marian13/convenient_service/wiki/Release:-GitHub-Release-and-CHANGELOG).
+- Make sure you are familiar with the [Release: Automation](https://github.com/marian13/convenient_service/wiki/Release:-Automation).
 
 - Open a [release PR](https://github.com/marian13/convenient_service/pulls?q=is%3Apr+release).
 
