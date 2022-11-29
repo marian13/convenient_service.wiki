@@ -2,7 +2,7 @@ Maintenance of [GitHub Releases](https://github.com/marian13/convenient_service/
 
 - Merges to the `main` branch may create/update a [release PR](https://github.com/googleapis/release-please#whats-a-release-pr).
 
-- Once the release PR is merged - a new GitHub Release and git tag are created.
+- Once the release PR is merged - a new [GitHub Releases](https://github.com/marian13/convenient_service/releases) and [git tag](https://github.com/marian13/convenient_service/tags) are created.
 
   <img width="720" alt="Screenshot 2022-11-29 at 21 10 12" src="https://user-images.githubusercontent.com/22632866/204624471-346172da-6e1f-4643-8dcc-db135107c16e.png">
 
