@@ -4,7 +4,7 @@
 
 - Open a [release PR](https://github.com/marian13/convenient_service/pulls?q=is%3Apr+release).
 
-  <img width="720" alt="Screenshot 2022-11-29 at 21 28 38" src="https://user-images.githubusercontent.com/22632866/204629660-9c17c020-54e1-4823-8b5e-334b99f20a0b.png">
+  <img width="720" alt="Screenshot 2022-11-29 at 20 57 40" src="https://user-images.githubusercontent.com/22632866/204631667-f1bfc65f-4722-4f63-b6f6-89c96801f7ef.png">
 
 - Remove unnecessary commit messages from the release PR description.
 
