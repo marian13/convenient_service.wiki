@@ -8,7 +8,7 @@
 
 - Remove unnecessary commit messages from the release PR description.
 
-- Remove unnecessary commit messages from `CHANGELOG.md` (you can do it even in the GitHub web editor). 
+- Remove unnecessary commit messages from `CHANGELOG.md` (you can do it even in the [GitHub web editor](https://docs.github.com/en/codespaces/the-githubdev-web-based-editor)). 
 
   <img width="720" alt="Screenshot 2022-11-29 at 21 00 15" src="https://user-images.githubusercontent.com/22632866/204621753-c1a54228-8fe9-4977-8170-ebd6ca94e1eb.png">
 
