@@ -14,8 +14,6 @@
 
 - Merge the release PR.
 
----
-
 - Navigate to the project folder locally.
   ```bash
   cd ~/Projects/convenient_service
