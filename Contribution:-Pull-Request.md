@@ -14,7 +14,7 @@ CS-\d+_short_description
 
 `_` - underscore separator between `CS-\d` and short description.
 
-`short_description` - anything that makes sense in the context of PR, words are split by underscores.
+`short_description` - anything that makes sense in the context of branch, words are split by underscores.
 
 **Examples:**
 
