@@ -10,7 +10,7 @@ CS-\d+_short_description
 
 `-` dash separator between `CS` and `\d+`, for example, `CS-9`.
 
-`\d+` - issue number if you have one or the first letter of your name 🙂. 
+`\d+` - issue number if you have one (or the first letter of your name 🙂). 
 
 `_` - underscore separator between `CS-\d` and short description.
 
