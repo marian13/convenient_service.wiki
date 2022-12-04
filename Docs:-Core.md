@@ -14,6 +14,8 @@ Before you start, please, make sure you are familiar with the following concepts
 
 - [Chain of Responsibilty](https://refactoring.guru/design-patterns/chain-of-responsibility).
 
+- [Before/after/around] callbacks.
+
 - [Middleware](https://github.com/Ibsciss/ruby-middleware).
 
 - [Sequence Diagrams](https://github.com/marian13/convenient_service/wiki/Development:-Glossary#sequence-diagram).
