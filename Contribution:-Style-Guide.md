@@ -1,4 +1,4 @@
-### Do NOT pollute interfaces of user-facing classes by extra methods
+## Do NOT pollute interfaces of user-facing classes by extra methods
 
 For example, it is sound pretty reasonable to extract `@__config__ ||= Entities::Config.new(klass: self)` into `def config` method.
 
@@ -26,7 +26,7 @@ end
 
 See [Wrap user-visible internal instance variables](https://github.com/marian13/convenient_service/wiki/Contribution:-Style-Guide#wrap-user-visible-internal-instance-variables-methods-and-arguments-with-double-underscores).
 
-### Document method signatures
+## Document method signatures
 
 Use [YARD tags](https://rubydoc.info/gems/yard/file/docs/Tags.md). For example:
 
@@ -67,13 +67,13 @@ def call
 end
 ```
 
-### Wrap user-visible internal instance variables, methods, and arguments with double underscores
+## Wrap user-visible internal instance variables, methods, and arguments with double underscores
 
 That is needed to avoid possible [naming overlaps](https://github.com/rubocop/ruby-style-guide#prefer-__send__). 
 
 For example, `@config` was [renamed](https://github.com/marian13/convenient_service/commit/8627e09c1a0f86741e4e606f8a310791e634f32f) to `@__config__` since it is end-user-facing.
 
-### Add logs to the most vital (but not trivial to reverse engineer) parts of the library
+## Add logs to the most vital (but not trivial to reverse engineer) parts of the library
 
 Config commitment is a good example:
 
