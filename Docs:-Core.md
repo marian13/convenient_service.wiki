@@ -14,7 +14,7 @@ Before you start, please, make sure you are familiar with the following concepts
 
 - [Chain of Responsibilty](https://refactoring.guru/design-patterns/chain-of-responsibility).
 
-- [Before/after/around] callbacks.
+- [Before/after/around callbacks](https://api.rubyonrails.org/classes/ActiveSupport/Callbacks.html).
 
 - [Middleware](https://github.com/Ibsciss/ruby-middleware).
 
