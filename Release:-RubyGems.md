@@ -26,7 +26,7 @@
 
 - Pull the latest changes.
   ```
-  git pull -u origin main
+  git pull origin main
   ```
 
 - Run `task release` (it uses [gem-release](https://github.com/svenfuchs/gem-release) under the hood).
