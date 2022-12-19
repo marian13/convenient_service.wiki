@@ -1,4 +1,6 @@
-## The lower amount of `if` statements, the easier to live.
+## The lower amount of `if` statements, the easier to understand the code
+
+## The lower amount of rules to remember, the easier to maintain the code
 
 ---
 
