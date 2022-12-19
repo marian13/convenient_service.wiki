@@ -2,7 +2,7 @@
 
 - The lower amount of rules to remember, the easier to maintain the code.
 
-- The lower amount of principles to explain, the easier to automate the code.
+- The higher level of automation, the less amount of principles to explain.
 
 - Convenience via quality is the key.
  
