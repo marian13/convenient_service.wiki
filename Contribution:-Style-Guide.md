@@ -88,3 +88,22 @@ ConvenientService.logger.debug { "[Core] Committed config for `#{self}` | Trigge
 ```ruby
 ConvenientService.logger.debug { "[Core] Committed config for `#{self}` | Triggered by `.commit_config!`"
 ```
+
+## Always try to decrease the amount of the `if` statements, especially in runtime.
+
+For example, the following techniques may help:
+
+### Consistent return values
+
+| Happy path | Unhappy path | Examples |
+| - | - | - |
+| Hash | `{}` (empty hash) | 
+| Array | `[]` (empty array) |
+| String | `""` (empty string) |
+| Object | Empty object |
+| Object | NilObject |
+  
+**Sources:**
+
+- [The Anti-IF Campaign](https://francescocirillo.com/products/the-anti-if-campaign).
+- [Rails Refactoring Example: Introduce Null Object](https://thoughtbot.com/blog/rails-refactoring-example-introduce-null-object)
