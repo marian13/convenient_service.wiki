@@ -2,9 +2,23 @@
 
 - The lower amount of rules to remember, the easier to maintain the code.
 
-- The higher level of automation, the less amount of principles to explain.
+- The higher level of automation, the fewer processes to control manually.
 
-- Convenience via quality is the key.
+- Practical SOLID.
+
+- Expose why the code is written, and hide how it is written.
+
+- Learn once, use everywhere.
+
+- Accumulation effect.
+
+- Hard to write a test - refactor. Hard to add a feature/fix - refactor. Hard to refactor - refactor.
+
+- Separate the code that changes frequently from the code that almost never changes (separate business logic from utility code).
+
+- Organize the flow in a way that helps to achieve the goal in a quicker, simpler more effective way, do not introduce new [stumbling blocks](https://dictionary.cambridge.org/dictionary/english/stumbling-block) instead.   
+
+- Convenience via quality.
  
 ---
 
