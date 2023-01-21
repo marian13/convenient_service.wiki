@@ -34,7 +34,7 @@
 
 - Separate the code that changes frequently from the code that almost never changes (separate business logic from utility code).
 
-- Extract utility code immediately.
+- Extract utility code immediately, since there is no time to search for it in the future.
 
 ---
 
