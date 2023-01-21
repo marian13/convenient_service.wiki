@@ -10,6 +10,8 @@
 
 - Practical SOLID.
 
+- Tell, Don't Ask.
+
 - Hard to write a test - refactor. Hard to add a feature/fix - refactor. Hard to refactor - refactor.
 
 - Move the complexity from the runtime into the build time.
