@@ -8,17 +8,19 @@
 
 ---
 
-- Whenever any behavior peace is modified, at least one test must fail.
-
-- Mocking is always the last available solution, never the first one.
-
----
-
 - Practical SOLID.
 
 - Hard to write a test - refactor. Hard to add a feature/fix - refactor. Hard to refactor - refactor.
 
 - Move the complexity from the runtime into the build time.
+
+---
+
+- Whenever any behavior peace is modified, at least one test must fail.
+
+- Unit and integration tests are parts of a single whole.
+
+- Mocking is always the last available solution, never the first one.
 
 ---
 
