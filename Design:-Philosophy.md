@@ -8,6 +8,12 @@
 
 ---
 
+- Whenever any behavior peace is modified, at least one test must fail.
+
+- Mocking is always the last available solution, never the first one.
+
+---
+
 - Practical SOLID.
 
 - Hard to write a test - refactor. Hard to add a feature/fix - refactor. Hard to refactor - refactor.
@@ -30,8 +36,8 @@
 
 - Organize the flow in a way that helps to achieve the goal in a quicker, simpler more effective way, do not introduce new [stumbling blocks](https://dictionary.cambridge.org/dictionary/english/stumbling-block) instead.   
 
+---
+
 - Convenience via quality.
  
 ---
-
-❗ This page is still a work in progress. More info is yet to come ❗
