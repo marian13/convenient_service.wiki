@@ -34,6 +34,8 @@
 
 - Separate the code that changes frequently from the code that almost never changes (separate business logic from utility code).
 
+- Extract utility code immediately.
+
 ---
 
 - Organize the flow in a way that helps to achieve the goal in a quicker, simpler more effective way, do not introduce new [stumbling blocks](https://dictionary.cambridge.org/dictionary/english/stumbling-block) instead.   
