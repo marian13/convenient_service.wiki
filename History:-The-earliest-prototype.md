@@ -37,7 +37,7 @@ class Service
 end
 ```
 
-```
+```ruby
 ##
 # service/failed_result.rb
 #
