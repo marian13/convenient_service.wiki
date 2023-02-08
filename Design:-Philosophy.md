@@ -47,3 +47,11 @@
 - Convenience via quality.
  
 ---
+
+- The library should predict its possible(reasonable enough) use cases.
+
+- The library should provide the complete interface.
+
+- The library should cause minimal negative effects when used against author's idea.
+
+---
