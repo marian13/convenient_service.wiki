@@ -55,3 +55,13 @@
 - The library should cause minimal negative effects when used against author's idea.
 
 ---
+
+- The more universal the code is, the safer (paranoic) it should be.
+  
+  The opposite is also valid.
+
+  The more isolated(low-level) the code is, the freer (more lose) it can be. (TODO: find a more expressive word than "loose")
+
+---
+
+
