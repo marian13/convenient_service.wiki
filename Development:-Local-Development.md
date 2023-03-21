@@ -173,6 +173,11 @@
   task rspec -- spec/lib/convenient_service/configs/standard_spec.rb:91
   ```
 
+- Run a single spec with logs.
+  ```bash
+  CONVENIENT_SERVICE_LOGGER_LEVEL=debug CONVENIENT_SERVICE_LOGGER_ENABLE_COLORS=true task rspec -- spec/lib/convenient_service/examples/standard/request_params/services/prepare_spec.rb:130
+  ```
+
 # Coverage
 
 - [SimpleCov](https://github.com/simplecov-ruby/simplecov)
