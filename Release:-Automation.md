@@ -13,3 +13,5 @@ Maintenance of [GitHub Releases](https://docs.github.com/en/repositories/releasi
 - `CHANGELOG.md` is based on the [commit messages](https://github.com/googleapis/release-please#how-should-i-write-my-commits) that should follow [Conventional Commits](https://www.conventionalcommits.org/en/v1.0.0/) specification.
 
 - In order to set the release version, [a commit with `Release-As`](https://github.com/googleapis/release-please#how-do-i-change-the-version-number) should be pushed to the release PR.
+
+- See [Release: RubyGems](https://github.com/marian13/convenient_service/wiki/Release:-RubyGems) for further instructions.
