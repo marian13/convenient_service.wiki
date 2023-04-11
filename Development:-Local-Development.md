@@ -109,6 +109,11 @@
 
 # Tests
 
+- Run all tests and specs.
+  ```bash
+  task test
+  ```
+
 - Run all specs ([RSpec](https://rspec.info/)).
 
   ```bash
@@ -159,7 +164,7 @@
   task rspec:dry
   ```
 
-- Run a single file.
+- Run a single spec file.
   ```bash
   task rspec -- spec/lib/convenient_service/configs/standard_spec.rb
   ```
@@ -176,6 +181,16 @@
 - Run a single spec with logs.
   ```bash
   CONVENIENT_SERVICE_LOGGER_LEVEL=debug CONVENIENT_SERVICE_LOGGER_ENABLE_COLORS=true task rspec -- spec/lib/convenient_service/examples/standard/request_params/services/prepare_spec.rb:130
+  ```
+
+- Run minitests.
+  ```bash
+  task minitest
+  ```
+
+- Run a single minitest file.
+  ```bash
+  task minitest -- test/lib/convenient_service/support/gems/rspec_test.rb
   ```
 
 # Coverage
